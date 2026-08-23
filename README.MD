@@ -1,2 +1,2 @@
 # New project
-This is a new project for learning.
+This is a new project for learning!
